@@ -9,8 +9,6 @@ adapts it per platform, generates thumbnails, renders every aspect ratio,
 publishes, reads the analytics, and learns — independently, per platform —
 before doing it again.
 
-🔗 **Live demo:** _[add your deployed Vercel URL here]_
-🎥 **Demo video:** _[add your 2–3 min Loom/YouTube link here]_
 
 ---
 
@@ -115,6 +113,3 @@ deliberate call on where to spend hackathon hours:
 - LinkedIn, X, and Facebook adapters (the `PlatformAdapter` interface makes
   each a single new file)
 
-## Team
-
-_[names / roles]_
